@@ -9,7 +9,7 @@ export const projectsData = [
     id: 1,
     projectName: "Wattly",
     projectDesc:
-      "Title 24 BEM and compliance software for California, covering performance and prescriptive compliance. Releasing in private beta.",
+      "Title 24 BEM and compliance software for California, covering performance and prescriptive compliance.",
     tags: [],
     code: "",
     demo: wattlyUrl,

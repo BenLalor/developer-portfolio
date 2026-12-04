@@ -26,7 +26,7 @@ EnergySoft. Energy Analyst, 2015 to 2019. Intern, 2014 to 2015.
 
 ## Selected work
 
-- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance. Releasing in private beta.
+- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance.
 - Virtual Compliance Assistant. Lead at NORESCO. Title 24 Part 6 form completion tool.
 - Compliance data. Developer and maintainer, NORESCO. Data pipelines in AWS and a secure API for large-scale building data, used to inform future policy decisions for building energy codes.
 

@@ -197,7 +197,6 @@ function ResumePage() {
               </a>
               . Founder. Title 24 BEM and Energy Code compliance software for
               California, covering performance and prescriptive compliance.
-              Releasing in private beta.
             </li>
             <li style={{ color: theme.tertiary80 }}>
               Virtual Compliance Assistant. Lead, NORESCO. Title 24 Part 6 form

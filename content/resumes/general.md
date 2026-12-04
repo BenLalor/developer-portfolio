@@ -33,7 +33,7 @@ EnergySoft. 2014 to 2019. Energy Analyst, 2015 to 2019. Intern, 2014 to 2015.
 
 ## Independent projects
 
-- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance. Releasing in private beta.
+- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance.
 
 ## Talks and publications
 
