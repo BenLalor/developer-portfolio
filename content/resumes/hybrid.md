@@ -6,7 +6,7 @@ https://www.benlalor.com · https://github.com/BenLalor · https://www.linkedin.
 
 ## Summary
 
-Full-stack developer with a background in building energy efficiency and building energy codes, based in Denver, Colorado. I have 12 years of experience as a Title 24 Part 6 subject matter expert. I build tools, training, and resources for Title 24 stakeholders for the Energy Code Ace platform, and I support development of future versions of energy codes and standards such as California's Energy Code (Title 24 Part 6) and the Washington State Energy Code (WSEC). I am an early adopter of generative AI since 2022, applying it across software development, energy modeling, and knowledge workflows. I am the founder of Wattly, Title 24 BEM and Energy Code compliance software covering performance and prescriptive compliance, currently awaiting CEC certification for the 2025 Energy Code.
+Full-stack developer with a background in building energy efficiency and building energy codes, based in Denver, Colorado. I have 12 years of experience as a Title 24 Part 6 subject matter expert. I build tools, training, and resources for Title 24 stakeholders for the Energy Code Ace platform, and I support development of future versions of energy codes and standards such as California's Energy Code (Title 24 Part 6) and the Washington State Energy Code (WSEC). I am an early adopter of generative AI since 2022, applying it across software development, energy modeling, and knowledge workflows. I am the founder of Wattly, Title 24 BEM and Energy Code compliance software covering performance and prescriptive compliance.
 
 ## Experience
 
@@ -34,7 +34,7 @@ Energy Analyst, 2015 to 2019. Intern, 2014 to 2015.
 
 ## Selected work
 
-- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance. Currently awaiting CEC certification for the 2025 Energy Code. Releasing in private beta.
+- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance.
 - Virtual Compliance Assistant. Lead, NORESCO. Title 24 Part 6 form completion tool.
 - Compliance data. Developer and maintainer, NORESCO. Data pipelines in AWS and a secure API for large-scale building data, used to inform future policy decisions for building energy codes.
 

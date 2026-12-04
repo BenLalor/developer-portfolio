@@ -32,9 +32,7 @@ function About() {
                       >
                         Wattly
                       </a>
-                      , Title 24 BEM and Energy Code compliance software,
-                      currently awaiting CEC certification for the 2025 Energy
-                      Code.
+                      , Title 24 BEM and Energy Code compliance software.
                     </p>
                 </div>
                 <div className="about-img">
