@@ -7,7 +7,7 @@ https://www.linkedin.com/in/ben-lalor-1aab8997 · https://github.com/BenLalor ·
 
 ## Summary
 
-Full-stack developer and Title 24 Part 6 subject matter expert with 12 years of experience in building energy codes and compliance software. Builds tools, training, and resources for Energy Code Ace, supports future code development (Title 24 Part 6, WSEC), and applies generative AI across software, energy modeling, and knowledge workflows as an early adopter since 2022. Founder of Wattly (https://wattlysolutions.com), a Title 24 BEM and Energy Code compliance platform currently awaiting CEC certification for the 2025 Energy Code.
+Full-stack developer and Title 24 Part 6 subject matter expert with 12 years of experience in building energy codes and compliance software. Builds tools, training, and resources for Energy Code Ace, supports future code development (Title 24 Part 6, WSEC), and applies generative AI across software, energy modeling, and knowledge workflows as an early adopter since 2022. Founder of Wattly (https://wattlysolutions.com), a Title 24 BEM and Energy Code compliance platform.
 
 ## Experience
 
@@ -33,7 +33,7 @@ EnergySoft. 2014 to 2019. Energy Analyst, 2015 to 2019. Intern, 2014 to 2015.
 
 ## Independent projects
 
-- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance. Currently awaiting CEC certification for the 2025 Energy Code. Releasing in private beta.
+- Wattly (https://wattlysolutions.com). Founder. Title 24 BEM and Energy Code compliance software for California, covering performance and prescriptive compliance. Releasing in private beta.
 
 ## Talks and publications
 

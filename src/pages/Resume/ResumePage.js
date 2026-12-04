@@ -197,7 +197,6 @@ function ResumePage() {
               </a>
               . Founder. Title 24 BEM and Energy Code compliance software for
               California, covering performance and prescriptive compliance.
-              Currently awaiting CEC certification for the 2025 Energy Code.
               Releasing in private beta.
             </li>
             <li style={{ color: theme.tertiary80 }}>
