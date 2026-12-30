@@ -25,7 +25,10 @@
     "web-vitals": "^1.0.1"
   },
   "scripts": {
+    "projects": "git submodule update --init && node scripts/copy-projects.js",
+    "prestart": "npm run projects",
     "start": "NODE_OPTIONS=--openssl-legacy-provider react-scripts start",
+    "prebuild": "npm run projects",
     "build": "NODE_OPTIONS=--openssl-legacy-provider react-scripts build",
     "postbuild": "cp build/index.html build/404.html && cp build/index.html build/resume/index.html",
     "test": "NODE_OPTIONS=--openssl-legacy-provider react-scripts test",

@@ -185,6 +185,13 @@ The PDF skills block did not extract as text (likely icon/image layout). The lis
 Kept as a smaller personal project: the public NRCC-LTS form tool  
 https://github.com/BenLalor/LTS_ComplianceSoftware_VanillaJavascript
 
+## Energy Code Gap
+
+Hosted on this site at `/energy-code-gap/`, linked from its card under Selected work. Source: https://github.com/BenLalor/energy-code-gap
+
+- A county map of how far US homes and commercial buildings are from today's energy code. It is a personal project
+- Built from the public ResStock and ComStock 2026 releases. Say "modeled", since these are simulated buildings and not a survey
+
 ## Resume files
 
 | File | Role |

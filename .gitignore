@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# copied from projects/ by scripts/copy-projects.js
+/public/energy-code-gap

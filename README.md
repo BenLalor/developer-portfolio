@@ -34,6 +34,15 @@ npm start
 yarn start
 ```
 
+### Projects hosted on this site
+[Energy Code Gap](https://github.com/BenLalor/energy-code-gap) is its own repository, included here as a submodule in `projects/energy-code-gap`. `npm start` and `npm run build` fetch it and copy its page to `public/energy-code-gap`, so it's served at `/energy-code-gap/`.
+
+To bring in a newer version of it, then deploy as usual:
+```
+git submodule update --remote projects/energy-code-gap
+git commit -am "Update Energy Code Gap"
+```
+
 ### Deploy to www.BenLalor.com
 ```
 npm run deploy

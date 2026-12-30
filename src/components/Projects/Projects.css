@@ -34,9 +34,10 @@
 
 .projects--bodyContainer {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: center;
-    gap: 4.5rem;
+    /* One row of four: cards keep their 320px where there is room, and the gap takes up the rest */
+    gap: clamp(1rem, calc((100vw - 1360px) / 3), 4.5rem);
     width: 100%;
 }
 
@@ -80,6 +81,7 @@
         align-items: center;
         justify-content: center;
         width: 100%;
+        gap: 4.5rem;
     }
 }
 

@@ -4,7 +4,17 @@ import Fade from "react-reveal/Fade";
 import placeholder from "../../../assets/png/placeholder.png";
 import "./SingleProject.css";
 
-function SingleProject({ id, name, desc, image, theme, kicker, url }) {
+function SingleProject({
+  id,
+  name,
+  desc,
+  image,
+  theme,
+  kicker,
+  url,
+  page,
+  pageLabel,
+}) {
   const headingId = name.replace(/\s+/g, "-").toLowerCase();
   const heading = (
     <h2 id={headingId} style={{ color: theme.tertiary }}>
@@ -26,7 +36,12 @@ function SingleProject({ id, name, desc, image, theme, kicker, url }) {
               {kicker}
             </p>
           )}
-          {url ? (
+          {page ? (
+            <a className="project-link" href={page}>
+              {heading}
+              {imageEl}
+            </a>
+          ) : url ? (
             <a
               className="project-link"
               href={url}
@@ -46,6 +61,15 @@ function SingleProject({ id, name, desc, image, theme, kicker, url }) {
           <p className="project--desc" style={{ color: theme.tertiary }}>
             {desc}
           </p>
+          {page && (
+            <a
+              className="project-open"
+              href={page}
+              style={{ color: theme.tertiary, borderColor: theme.tertiary }}
+            >
+              {pageLabel}
+            </a>
+          )}
         </div>
       </article>
     </Fade>

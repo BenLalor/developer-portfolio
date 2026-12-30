@@ -1,0 +1,4 @@
+[submodule "projects/energy-code-gap"]
+	path = projects/energy-code-gap
+	url = https://github.com/BenLalor/energy-code-gap.git
+	branch = main
