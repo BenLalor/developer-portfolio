@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="robots" content="noindex">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Energy Code Gap | Ben Lalor</title>
+    <meta
+      name="description"
+      content="An interactive county map of how many US homes and commercial buildings would meet their local energy code today, built from the public ResStock and ComStock models."
+    />
+    <meta name="theme-color" content="#212121" />
+    <link rel="canonical" href="https://www.benlalor.com/energy-code-gap/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ben Lalor" />
+    <meta property="og:title" content="Energy Code Gap" />
+    <meta
+      property="og:description"
+      content="How many of America's buildings would meet their local energy code today, county by county."
+    />
+    <meta
+      property="og:url"
+      content="https://www.benlalor.com/energy-code-gap/"
+    />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap"
+    />
+    <link rel="stylesheet" href="map.css" />
+    <script src="map.js" defer></script>
+  </head>
+  <body>
+    <header class="site">
+      <nav aria-label="Site">
+        <a href="../index.html#projects" aria-label="Back to Ben Lalor's projects"
+          ><span aria-hidden="true">&larr;</span> Projects</a
+        >
+        <a class="name" href="../index.html">Ben Lalor</a>
+        <a
+          class="code"
+          href="https://github.com/BenLalor/energy-code-gap"
+          >Code</a
+        >
+      </nav>
+    </header>
+    <main id="m" data-g="homes">
+      <div class="hero">
+        <div>
+          <h1>
+            <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M3 4h26M3 28h26" />
+              <path d="M16 9v14M12 12.5 16 8.5l4 4M12 19.5l4 4 4-4" />
+            </svg>
+            Energy Code Gap
+          </h1>
+          <p>
+            How many of America's homes and commercial buildings would meet
+            their local energy code today, county by county.
+          </p>
+        </div>
+        <div id="top" aria-label="The gap in three numbers" role="group"></div>
+      </div>
+      <div id="app">
+        <div>
+          <div class="seg" role="group" aria-label="Kind of building">
+            <button data-g="homes" id="g-homes">Homes</button
+            ><button data-g="commercial" id="g-commercial">Commercial</button>
+          </div>
+          <select id="pick" aria-label="Map layer"></select>
+          <div id="list"></div>
+        </div>
+        <div>
+          <div class="head">
+            <div>
+              <h2 id="t">Loading the map</h2>
+              <p id="d" class="mute" style="margin-top: 6px"></p>
+            </div>
+            <p class="nat">
+              <b id="n"></b><span class="mute small" id="nl"></span>
+            </p>
+          </div>
+          <div id="wrap">
+            <canvas
+              id="c"
+              tabindex="0"
+              role="img"
+              aria-label="County map"
+            ></canvas>
+            <div id="tip" hidden></div>
+            <div class="zoom">
+              <button id="zi" aria-label="Zoom in">+</button
+              ><button id="zo" aria-label="Zoom out">&minus;</button
+              ><button
+                id="zr"
+                aria-label="Show the whole country"
+                title="Whole country"
+              >
+                &#8634;
+              </button>
+            </div>
+          </div>
+          <div id="leg"></div>
+          <div class="keys">
+            <span>Tap a county for all its numbers, below.</span
+            ><span><i class="sw n"></i><span id="nonel">No data</span></span
+            ><label
+              ><input type="checkbox" id="thin" checked /><span
+                ><i class="sw t"></i
+                ><span id="thinl">Mark thin counties</span></span
+              ></label
+            >
+          </div>
+          <p id="w" class="small mute"></p>
+        </div>
+      </div>
+      <section>
+        <h2 id="cn">Pick a county</h2>
+        <p id="cs" class="mute"></p>
+        <p id="cc"></p>
+        <div id="find">
+          <input
+            id="q"
+            type="search"
+            placeholder="Find a county, like Jefferson CO"
+            aria-label="Find a county"
+            autocomplete="off"
+          />
+          <div id="hits" hidden></div>
+        </div>
+        <div class="two" id="card"></div>
+      </section>
+      <section>
+        <h2>What stands out</h2>
+        <div id="stand"></div>
+      </section>
+      <section>
+        <h2 id="sh">By state</h2>
+        <p class="mute" id="sd"></p>
+        <div id="states"></div>
+      </section>
+      <section>
+        <h2>How to read this</h2>
+        <div class="notes" id="notes"></div>
+      </section>
+    </main>
+    <footer class="foot">
+      <a href="../index.html#projects"
+        ><span aria-hidden="true">&larr;&nbsp;</span> Back to projects</a
+      >
+    </footer>
+  </body>
+</html>
