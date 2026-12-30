@@ -21,7 +21,7 @@ export const projectsData = [
     id: 4,
     projectName: "Energy Code Gap",
     projectDesc:
-      "Interactive county map of how far US homes and commercial buildings are from today's energy code, built from the public ResStock and ComStock models.",
+      "Interactive county map of how many US homes and commercial buildings would meet their local energy code, built from the public ResStock and ComStock models.",
     tags: [],
     code: "",
     demo: "",
