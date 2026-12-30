@@ -32,6 +32,8 @@ function Projects() {
                   image={project.image}
                   kicker={project.kicker}
                   url={project.demo}
+                  page={project.page}
+                  pageLabel={project.pageLabel}
                 />
               ))}
             </div>

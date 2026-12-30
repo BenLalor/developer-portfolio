@@ -93,6 +93,8 @@ function ProjectPage() {
                                 desc={project.projectDesc}
                                 image={project.image}
                                 kicker={project.kicker} 
+                                page={project.page}
+                                pageLabel={project.pageLabel}
                             />
                         ))}
                    </Grid>
